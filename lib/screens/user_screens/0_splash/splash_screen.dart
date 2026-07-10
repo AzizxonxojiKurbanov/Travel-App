@@ -30,7 +30,7 @@ class _SplashscreenState extends State<Splashscreen> {
       backgroundColor: AppColors.background,
       body: Center(
         child: Text(
-          "Mascan Travel",
+          "Mascan Travell",
           style: TextStyle(color: AppColors.primary),
         ),
       ),
