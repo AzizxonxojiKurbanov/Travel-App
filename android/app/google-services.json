@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "414373074189",
+    "project_id": "paid-account-76d3a",
+    "storage_bucket": "paid-account-76d3a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:414373074189:android:56f8440777cd33b568cc44",
+        "android_client_info": {
+          "package_name": "uz.kurbanov.mascan_travel"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBoxzxB3-VU5yxp5gJQUJNMNrQBYbnP-MQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
